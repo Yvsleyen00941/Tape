@@ -181,7 +181,12 @@ add `-TapeShotsAlpha YES` to keep their transparency, to lay them over a real sc
 - Logos come from third-party services and are cached for 30 days in
   `~/Library/Application Support/Tape/Logos`.
 
-## Also by Yorben
+## More apps by Yorben
 
-- **[Cockpit](https://github.com/Yvsleyen00941/Cockpit)** — Unified daily productivity HUD and menu bar daemon.
-- **[Rime](https://github.com/Yvsleyen00941/Rime)** — Distraction-free reading engine for PDF, EPUB, and Markdown with typography-first continuous layout.
+All free and open source.
+
+- **[Veil](https://github.com/Yvsleyen00941/Veil)**: Focus app for Mac: the whole screen freezes over, except the one or two apps you work in. [Website](https://yorben.me/veil/)
+- **[Rime](https://github.com/Yvsleyen00941/Rime)**: PDF reader for Mac: only the page is left, the rest freezes over. [Website](https://yorben.me/rime/)
+- **[Needle](https://github.com/Yvsleyen00941/Needle)**: What’s playing, in the empty corner beside the Dock. [Website](https://yorben.me/needle/)
+- **[Cockpit](https://github.com/Yvsleyen00941/Cockpit)**: Your day on one screen, for Mac and iPad. [Website](https://yorben.me/cockpit/)
+- **[Waybill](https://github.com/Yvsleyen00941/Waybill)**: A delivery game for iPad, in 3D. [Website](https://yorben.me/waybill/)
