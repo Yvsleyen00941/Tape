@@ -8,7 +8,7 @@
 [![Swift](https://img.shields.io/badge/Swift-6-orange?style=flat-square&logo=swift)](https://swift.org)
 [![Platform](https://img.shields.io/badge/Platform-macOS%2026%2B-lightgrey?style=flat-square&logo=apple)](https://yorben.me/tape/)
 
-A stock ticker that runs beside the Dock. Your own stocks, ETFs, indices and crypto show up
+**Tape is a free, open-source stock ticker for your Mac desktop.** It runs beside the Dock and needs no account. Your own stocks, ETFs, indices and crypto show up
 in the empty corner next to the Dock's glass: names in their logo's colour, prices, and the day's
 move in mint or coral. Nothing else is drawn: no bar and no background.
 
@@ -180,6 +180,11 @@ add `-TapeShotsAlpha YES` to keep their transparency, to lay them over a real sc
   so light or dark text is chosen for that still. Contrast in Settings can fix it either way.
 - Logos come from third-party services and are cached for 30 days in
   `~/Library/Application Support/Tape/Logos`.
+
+## Guides
+
+- [How to get a stock ticker on your Mac desktop](https://yorben.me/guides/stock-ticker-mac-desktop/)
+- [The best free stock ticker apps for Mac, compared](https://yorben.me/guides/best-stock-ticker-apps-mac/)
 
 ## More apps by Yorben
 
