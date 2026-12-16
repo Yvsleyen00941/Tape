@@ -16,7 +16,7 @@ move in mint or coral. Nothing else is drawn: no bar and no background.
 
 ## Install
 
-- **Download** `Tape-macOS-v1.0.0.zip` from [Releases](https://github.com/Yvsleyen00941/Tape/releases/latest),
+- **Download** `Tape-macOS-v1.0.1.zip` from [Releases](https://github.com/Yvsleyen00941/Tape/releases/latest),
   unzip it and move Tape to Applications.
 - **Homebrew:** `brew install --cask Yvsleyen00941/tap/tape`
 
